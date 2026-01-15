@@ -1,0 +1,321 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{114065D0-094A-48D1-87F9-89E9CDBC3CDF}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ResearchLinkApp</RootNamespace>
+    <AssemblyName>ResearchLinkApp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Forms\AddJobForm .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddJobForm .Designer.cs">
+      <DependentUpon>AddJobForm .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AddResearchPaperForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddResearchPaperForm.Designer.cs">
+      <DependentUpon>AddResearchPaperForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AdminDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AdminDashboard.Designer.cs">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AuthorDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AuthorDashboard.Designer.cs">
+      <DependentUpon>AuthorDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EditJobForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EditJobForm.Designer.cs">
+      <DependentUpon>EditJobForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EditResearchPaperForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EditResearchPaperForm.Designer.cs">
+      <DependentUpon>EditResearchPaperForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\EditUserForm .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\EditUserForm .Designer.cs">
+      <DependentUpon>EditUserForm .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\JobApplication.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\JobApplication.Designer.cs">
+      <DependentUpon>JobApplication.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ManageHomeDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ManageHomeDashboard.Designer.cs">
+      <DependentUpon>ManageHomeDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ManageJobsDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ManageJobsDashboard.Designer.cs">
+      <DependentUpon>ManageJobsDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ManagePapersDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ManagePapersDashboard.Designer.cs">
+      <DependentUpon>ManagePapersDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ManageUserDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ManageUserDashboard.Designer.cs">
+      <DependentUpon>ManageUserDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\JobPostingControl .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\JobPostingControl .Designer.cs">
+      <DependentUpon>JobPostingControl .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MyProfileUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MyProfileUser.Designer.cs">
+      <DependentUpon>MyProfileUser.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ResearchPapersControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ResearchPapersControl.Designer.cs">
+      <DependentUpon>ResearchPapersControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RegistrationForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RegistrationForm.Designer.cs">
+      <DependentUpon>RegistrationForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ResetPasswordForm .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ResetPasswordForm .Designer.cs">
+      <DependentUpon>ResetPasswordForm .cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ShowApplicantsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ShowApplicantsForm.Designer.cs">
+      <DependentUpon>ShowApplicantsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UserControlAppliedJobs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserControlAppliedJobs.Designer.cs">
+      <DependentUpon>UserControlAppliedJobs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UserControlJobs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserControlJobs.Designer.cs">
+      <DependentUpon>UserControlJobs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UserControlResearch.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserControlResearch.Designer.cs">
+      <DependentUpon>UserControlResearch.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UserDashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserDashboard.Designer.cs">
+      <DependentUpon>UserDashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\Author.cs" />
+    <Compile Include="Models\JobApplication.cs" />
+    <Compile Include="Models\JobPosting.cs" />
+    <Compile Include="Models\ResearchPaper.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="Models\UserProfile.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="researchLinkDBDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>researchLinkDBDataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Utilities\DatabaseHelper.cs" />
+    <EmbeddedResource Include="Forms\AddJobForm .resx">
+      <DependentUpon>AddJobForm .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AddResearchPaperForm.resx">
+      <DependentUpon>AddResearchPaperForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AdminDashboard.resx">
+      <DependentUpon>AdminDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AuthorDashboard.resx">
+      <DependentUpon>AuthorDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EditJobForm.resx">
+      <DependentUpon>EditJobForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EditResearchPaperForm.resx">
+      <DependentUpon>EditResearchPaperForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\EditUserForm .resx">
+      <DependentUpon>EditUserForm .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\JobApplication.resx">
+      <DependentUpon>JobApplication.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ManageHomeDashboard.resx">
+      <DependentUpon>ManageHomeDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ManageJobsDashboard.resx">
+      <DependentUpon>ManageJobsDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ManagePapersDashboard.resx">
+      <DependentUpon>ManagePapersDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ManageUserDashboard.resx">
+      <DependentUpon>ManageUserDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\JobPostingControl .resx">
+      <DependentUpon>JobPostingControl .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MyProfileUser.resx">
+      <DependentUpon>MyProfileUser.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ResearchPapersControl.resx">
+      <DependentUpon>ResearchPapersControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\RegistrationForm.resx">
+      <DependentUpon>RegistrationForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ResetPasswordForm .resx">
+      <DependentUpon>ResetPasswordForm .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ShowApplicantsForm.resx">
+      <DependentUpon>ShowApplicantsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserControlAppliedJobs.resx">
+      <DependentUpon>UserControlAppliedJobs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserControlJobs.resx">
+      <DependentUpon>UserControlJobs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserControlResearch.resx">
+      <DependentUpon>UserControlResearch.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UserDashboard.resx">
+      <DependentUpon>UserDashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Controllers\" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="researchLinkDBDataSet.xsc">
+      <DependentUpon>researchLinkDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="researchLinkDBDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>researchLinkDBDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="researchLinkDBDataSet.xss">
+      <DependentUpon>researchLinkDBDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="Resources\images\home.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images\sign-out.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images\users-alt.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images\research-paper.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

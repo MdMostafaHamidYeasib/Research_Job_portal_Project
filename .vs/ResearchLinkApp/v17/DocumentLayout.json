@@ -1,0 +1,631 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\myprofileuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\myprofileuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageUserDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:Forms\\ManageUserDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\utilities\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:utilities\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|e:\\4th semester, spring 23-24\\researchjobs\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\myprofileuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\myprofileuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\manageuserdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\manageuserdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\authordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\authordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\managepapersdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\managepapersdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\managejobsdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\managejobsdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\managehomedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\managehomedashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\researchpaperscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\researchpaperscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\showapplicantsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\showapplicantsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\researchpaperscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\researchpaperscontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageJobsDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:Forms\\ManageJobsDashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\jobpostingcontrol .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\jobpostingcontrol .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\jobapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\addjobform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\addjobform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\addresearchpaperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\addresearchpaperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\userdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\admindashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\Models\\UserProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:Models\\UserProfile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\resetpasswordform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\resetpasswordform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\resetpasswordform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\resetpasswordform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\registrationform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\usercontrolresearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\usercontrolresearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\managepapersdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\managepapersdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\authordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\authordashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\addresearchpaperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\addresearchpaperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\usercontrolresearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\usercontrolresearch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\Properties\\Resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:Properties\\Resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\researchlinkdbdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:researchlinkdbdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\JobPostingControl .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:Forms\\JobPostingControl .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\editresearchpaperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\editresearchpaperform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|E:\\4th Semester, Spring 23-24\\ResearchJobs\\forms\\edituserform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{114065D0-094A-48D1-87F9-89E9CDBC3CDF}|ResearchLinkApp.csproj|solutionrelative:forms\\edituserform .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Utilities\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "Utilities\\DatabaseHelper.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Utilities\\DatabaseHelper.cs",
+              "RelativeToolTip": "Utilities\\DatabaseHelper.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-28T05:30:41.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ManageUserDashboard.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageUserDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\ManageUserDashboard.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageUserDashboard.cs",
+              "RelativeToolTip": "Forms\\ManageUserDashboard.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAMwIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:30:33.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyProfileUser.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\MyProfileUser.cs",
+              "RelativeDocumentMoniker": "Forms\\MyProfileUser.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\MyProfileUser.cs [Design]",
+              "RelativeToolTip": "Forms\\MyProfileUser.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T06:10:28.571Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\LoginForm.cs [Design]",
+              "RelativeToolTip": "LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T08:21:35.278Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAADwvxkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T08:40:01.552Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManageUserDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageUserDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\ManageUserDashboard.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageUserDashboard.cs [Design]",
+              "RelativeToolTip": "Forms\\ManageUserDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:30:30.775Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\AdminDashboard.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T06:16:19.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MyProfileUser.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\MyProfileUser.cs",
+              "RelativeDocumentMoniker": "Forms\\MyProfileUser.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\MyProfileUser.cs",
+              "RelativeToolTip": "Forms\\MyProfileUser.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T06:11:18.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\AdminDashboard.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAWwB0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T17:15:35.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthorDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AuthorDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\AuthorDashboard.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\AuthorDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:28:13.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManagePapersDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManagePapersDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagePapersDashboard.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\ManagePapersDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:30:05.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManageJobsDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageJobsDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\ManageJobsDashboard.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\ManageJobsDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:29:52.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManageHomeDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageHomeDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\ManageHomeDashboard.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\ManageHomeDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:29:49.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ResearchPapersControl.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ResearchPapersControl.cs",
+              "RelativeDocumentMoniker": "Forms\\ResearchPapersControl.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\ResearchPapersControl.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:30:57.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ShowApplicantsForm.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ShowApplicantsForm.cs",
+              "RelativeDocumentMoniker": "Forms\\ShowApplicantsForm.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\ShowApplicantsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-27T17:14:13.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.config",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-06-19T10:52:31.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ResearchPapersControl.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ResearchPapersControl.cs",
+              "RelativeDocumentMoniker": "Forms\\ResearchPapersControl.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ResearchPapersControl.cs",
+              "RelativeToolTip": "Forms\\ResearchPapersControl.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAAAN4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:30:59.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ManageJobsDashboard.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageJobsDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\ManageJobsDashboard.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManageJobsDashboard.cs",
+              "RelativeToolTip": "Forms\\ManageJobsDashboard.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAqwIMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:29:57.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RegistrationForm.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "Forms\\RegistrationForm.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\RegistrationForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:30:54.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "JobPostingControl .cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\JobPostingControl .cs",
+              "RelativeDocumentMoniker": "Forms\\JobPostingControl .cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\JobPostingControl .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:28:26.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "JobApplication.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\JobApplication.cs",
+              "RelativeDocumentMoniker": "Forms\\JobApplication.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\JobApplication.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:28:22.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AddJobForm .cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AddJobForm .cs",
+              "RelativeDocumentMoniker": "Forms\\AddJobForm .cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\AddJobForm .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:28:08.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddResearchPaperForm.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AddResearchPaperForm.cs",
+              "RelativeDocumentMoniker": "Forms\\AddResearchPaperForm.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\AddResearchPaperForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T06:16:22.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UserDashboard.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\UserDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\UserDashboard.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\UserDashboard.cs",
+              "RelativeToolTip": "Forms\\UserDashboard.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T07:52:10.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminDashboard.Designer.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AdminDashboard.Designer.cs",
+              "RelativeDocumentMoniker": "Forms\\AdminDashboard.Designer.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\AdminDashboard.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T06:15:54.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UserDashboard.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\UserDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\UserDashboard.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\UserDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T05:42:13.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ResetPasswordForm .cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ResetPasswordForm .cs",
+              "RelativeDocumentMoniker": "Forms\\ResetPasswordForm .cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ResetPasswordForm .cs",
+              "RelativeToolTip": "Forms\\ResetPasswordForm .cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAqwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T08:44:17.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ManagePapersDashboard.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManagePapersDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\ManagePapersDashboard.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ManagePapersDashboard.cs",
+              "RelativeToolTip": "Forms\\ManagePapersDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:30:08.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ResetPasswordForm .cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\ResetPasswordForm .cs",
+              "RelativeDocumentMoniker": "Forms\\ResetPasswordForm .cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\ResetPasswordForm .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-21T08:31:50.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "Models\\UserProfile.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Models\\UserProfile.cs",
+              "RelativeToolTip": "Models\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T05:36:13.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RegistrationForm.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\RegistrationForm.cs",
+              "RelativeDocumentMoniker": "Forms\\RegistrationForm.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\RegistrationForm.cs",
+              "RelativeToolTip": "Forms\\RegistrationForm.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAkwGQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T19:39:21.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserControlResearch.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\UserControlResearch.cs",
+              "RelativeDocumentMoniker": "Forms\\UserControlResearch.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\UserControlResearch.cs",
+              "RelativeToolTip": "Forms\\UserControlResearch.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAYwKwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T16:57:03.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AuthorDashboard.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AuthorDashboard.cs",
+              "RelativeDocumentMoniker": "Forms\\AuthorDashboard.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AuthorDashboard.cs",
+              "RelativeToolTip": "Forms\\AuthorDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T16:14:03.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AddResearchPaperForm.cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AddResearchPaperForm.cs",
+              "RelativeDocumentMoniker": "Forms\\AddResearchPaperForm.cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\AddResearchPaperForm.cs",
+              "RelativeToolTip": "Forms\\AddResearchPaperForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T18:23:44.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserControlResearch.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\UserControlResearch.cs",
+              "RelativeDocumentMoniker": "Forms\\UserControlResearch.cs",
+              "ToolTip": "C:\\Users\\msi\\Videos\\ResearchJobs\\Forms\\UserControlResearch.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T17:07:31.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "Properties\\Resources.resx",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Properties\\Resources.resx",
+              "RelativeToolTip": "Properties\\Resources.resx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-01-22T06:48:17.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "researchLinkDBDataSet.xsd",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\researchLinkDBDataSet.xsd",
+              "RelativeDocumentMoniker": "researchLinkDBDataSet.xsd",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\researchLinkDBDataSet.xsd",
+              "RelativeToolTip": "researchLinkDBDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-06-03T11:10:47.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "JobPostingControl .cs",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\JobPostingControl .cs",
+              "RelativeDocumentMoniker": "Forms\\JobPostingControl .cs",
+              "ToolTip": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\JobPostingControl .cs",
+              "RelativeToolTip": "Forms\\JobPostingControl .cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAASwEEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:28:32.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "EditResearchPaperForm.cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\EditResearchPaperForm.cs",
+              "RelativeDocumentMoniker": "Forms\\EditResearchPaperForm.cs",
+              "ToolTip": "C:\\C#\\FirstProject\\ResearchLinkApp\\Forms\\EditResearchPaperForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T15:28:18.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "EditUserForm .cs [Design]",
+              "DocumentMoniker": "E:\\4th Semester, Spring 23-24\\ResearchJobs\\Forms\\EditUserForm .cs",
+              "RelativeDocumentMoniker": "Forms\\EditUserForm .cs",
+              "ToolTip": "C:\\C#\\FirstProject\\ResearchLinkApp\\Forms\\EditUserForm .cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-22T06:07:41.193Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
